@@ -1,4 +1,4 @@
-STAGE: dev
+ENVIRONMENT: dev
 DB_HOST: localhost
 DB_PORT: 3306
 DB_USERNAME: root
