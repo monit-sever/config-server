@@ -9,3 +9,4 @@ REDIS_HOST: localhost
 REDIS_PORT: 6379
 REDIS_USERNAME: default
 REDIS_PASSWORD: 
+HIT_SERVER: http://localhost:6000/health/system
