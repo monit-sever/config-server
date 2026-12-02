@@ -2,7 +2,7 @@ ENVIRONMENT: dev
 DB_HOST: 127.0.0.1
 DB_PORT: 3306
 DB_USERNAME: root
-DB_PASSWORD: password
+DB_PASSWORD: 
 DB_DATABASE: bup-worker-writer
 JWT_SECRET: qCCEzwsFHTaROi5LPX5fSIMmD4XdjyR5xepuGimHqkxQqJynRz
 REDIS_HOST: localhost
