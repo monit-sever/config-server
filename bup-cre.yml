@@ -3,7 +3,7 @@ DB_HOST: localhost
 DB_PORT: 3306
 DB_USERNAME: root
 DB_PASSWORD: 
-DB_DATABASE: bup-worker-writer
+DB_DATABASE: bup_worker
 JWT_SECRET: qCCEzwsFHTaROi5LPX5fSIMmD4XdjyR5xepuGimHqkxQqJynRz
 REDIS_HOST: localhost
 REDIS_PORT: 6379
