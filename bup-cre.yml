@@ -11,6 +11,6 @@ REDIS_PORT: 6379
 REDIS_USERNAME: default
 REDIS_PASSWORD: 
 HIT_SERVER: http://localhost:6000/health/system
-URL: http://localhost:5000
+URL: https://dentaste-be.onrender.com
 GET_ALL_USERS: /users/bup-list
 GET_ALL_PINFO: /patients/bup-list
