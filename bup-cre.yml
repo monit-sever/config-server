@@ -20,6 +20,6 @@ GET_ALL_PINFO: /patients/bup-list
 ENVI: local
 X_AUTH_TOKEN: 3f9c1e98ndvsn9kmdhjj32h00210
 # ALLOWED_IPS: 172.20.0.1 
-ALLOWED_IPS: 111.0.0.2,::1
+ALLOWED_IPS: 111.0.0.2
 AUTH_CHECK_PATH: /health/auth
 FIREWALL_ENABLED: true
